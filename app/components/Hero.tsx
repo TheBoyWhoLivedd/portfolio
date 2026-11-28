@@ -21,7 +21,7 @@ const Hero = () => {
           <p className="mb-4">
             I&apos;m a full-stack and applied AI engineer with more than five
             years of experience shipping production SaaS, mobile, government,
-            and financial systems. On my own product,{" "}
+            and financial systems. At{" "}
             <Link
               className="font-semibold text-secondary hover:text-black focus-visible:text-black"
               href="https://ezro.app"
@@ -30,9 +30,9 @@ const Hero = () => {
             >
               Ezro
             </Link>
-            , I build an AI agent that answers a small business&apos;s
-            customers on chat, email, SMS, WhatsApp and phone. I&apos;m also
-            the founding engineer at{" "}
+            , I build an AI support agent that handles a small business&apos;s
+            customer conversations across chat, email, SMS, WhatsApp and
+            phone. I&apos;m also the founding engineer at{" "}
             <span className="font-semibold text-secondary">
               Hitaji Technologies
             </span>

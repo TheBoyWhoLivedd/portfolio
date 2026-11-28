@@ -27,7 +27,7 @@ export const experiences = [
     company: "Ezro",
     url: "https://ezro.app",
     responsibilities:
-      "My own product, which I design, build and run alone: an AI agent that answers a small business's customers on chat, email, SMS, WhatsApp and phone, and follows procedures the owner writes in plain words. Built the agent runtime over the Claude and OpenAI APIs with resumable runs and human approval, an MCP server with OAuth, REST and GraphQL integrations with Shopify and Jobber, a 453-case eval suite that every prompt, tool or model change must pass, and phone calls over Twilio SIP and LiveKit.",
+      "Sole engineer on Ezro, an AI support agent for small businesses that handles customer conversations across chat, email, SMS, WhatsApp and phone and follows plain-English procedures written by the business owner. Built the agent runtime over the Claude and OpenAI APIs with resumable runs and human approval, an MCP server with OAuth, REST and GraphQL integrations with Shopify and Jobber, a 453-case eval suite that every prompt, tool or model change must pass, and phone calls over Twilio SIP and LiveKit.",
     technologies: [
       "TypeScript",
       "Node.js",
@@ -131,7 +131,7 @@ export const projects = [
     title: "Ezro — AI Customer Support Agent",
     slug: "ezro",
     description:
-      "An AI agent that answers a small business's customers on chat, email, SMS, WhatsApp and phone, follows procedures the owner writes in plain words, and acts in the business's own systems.",
+      "Ezro is an AI support agent for small businesses. It handles customer conversations across chat, email, SMS, WhatsApp and phone, follows plain-English procedures written by the business owner, and takes real actions inside the tools the business already uses.",
     url: "https://ezro.app",
     imageSrc: "",
     technologies: [
@@ -147,21 +147,21 @@ export const projects = [
     ],
     isNDA: false,
     clientProblem:
-      "A small business cannot staff every channel all day, and a chatbot that only answers questions does not finish the job: the customer still waits for a person to look up the order, move the booking or start the refund. Letting a model act in real systems is where it gets risky, because a wrong record shown to the wrong customer is a breach, not a typo.",
+      "Most small businesses cannot staff every support channel all day, and standard chatbots only get halfway through the job. Even after a bot answers the question, a person still has to step in to look up the order, move the booking or issue the refund. Letting a model act inside live business systems raises the stakes, though: showing one customer another customer's record isn't a harmless mistake, it's a data breach.",
     solution:
-      "I built my own agent loop over the Claude and OpenAI APIs, with tool calling, structured output held to a schema and a cost budget per run. A run is queued in the same transaction as the message that started it, and every model step is recorded before it is acted on, so a crashed run resumes from its step log. Before the model sees a record from a business's system, code compares its owner fields with the customer's verified identity and fails closed. A tool call held by policy waits for a person's approval.",
+      "I built a custom agent runtime on top of the Claude and OpenAI APIs, with tool calling, structured output held to a schema and a cost budget for every run. An incoming message queues its agent run inside the same database transaction, and every model step is written to a log before it is acted on, so a crashed run picks up right where it left off. To prevent data leaks, application code checks who owns a record against the customer's verified identity before the model ever sees it, and fails closed on any mismatch. Actions held by policy pause and wait for a person's approval.",
     keyFeatures: [
-      "Agent runtime: my own loop over the Claude and OpenAI APIs with tool calling, schema-held structured output and a cost budget per run",
-      "Resumable runs: each model step is recorded before it is acted on, so a run that crashes picks up from its step log",
-      "SaaS integrations over REST and GraphQL (Shopify, Jobber, calendars), with ownership checked in code before the model sees a record",
-      "Twilio and Meta webhooks are signature-checked and claimed by event id, so a repeated delivery is handled once",
-      "MCP server on the official TypeScript SDK, with OAuth and a consent screen where the owner picks what an agent may do",
-      "Every agent run and model step is an OpenTelemetry span; a handoff passes the conversation to staff",
-      "Evals before a change ships: 453 cases graded on what actually changed, not on what the agent said",
-      "Voice: phone calls over Twilio SIP into a self-hosted LiveKit stack",
+      "Custom agent runtime: built directly on the Claude and OpenAI APIs with tool calling, strict output schemas and per-run cost caps",
+      "Crash-resilient execution: every model step is persisted before it is acted on, so an interrupted run resumes cleanly from its step log",
+      "Verified SaaS integrations: connects to Shopify, Jobber and calendar APIs over REST and GraphQL, checking record ownership in code before any data reaches the model",
+      "Idempotent webhooks: Twilio and Meta webhooks are signature-checked and deduplicated by event ID, so a retry never triggers a second action",
+      "MCP server with granular permissions: built on the official TypeScript SDK with OAuth and a consent screen where the owner chooses exactly what an agent may do",
+      "Observability and human handoff: every run and model step is an OpenTelemetry span, and a handoff passes the full conversation to staff",
+      "Outcome-based eval suite: 453 cases graded on what actually changed in the underlying systems, not on what the agent said",
+      "Low-latency voice: phone calls route from Twilio SIP into a self-hosted LiveKit stack for real-time conversations",
     ],
     impact:
-      "A prompt, tool or model change is kept only if a held-out half of the eval suite improves by more than the noise; the first climb took it from 79% to 85%. Moving answers from the text agent to the call model cut phone reply time from 15–30 seconds to about 1.5 seconds in tests.",
+      "Prompt, tool and model changes only ship if they beat the noise on a held-out half of the 453-case eval suite, which took the held-out score from 79% to 85% in the first tuning pass. Moving voice answers out of the text-agent loop and into the call model cut phone reply time from 15–30 seconds to about 1.5 seconds in testing.",
     duration: "Feb 2026 – ongoing",
     teamSize: "1 developer",
     role: "Applied AI Engineer",
@@ -376,11 +376,11 @@ export const projectsTableData = [
     ],
     isNDA: false,
     description:
-      "An AI agent that answers a small business's customers on chat, email, SMS, WhatsApp and phone, follows procedures the owner writes in plain words, and acts in the business's own systems.",
+      "Ezro is an AI support agent for small businesses. It handles customer conversations across chat, email, SMS, WhatsApp and phone, follows plain-English procedures written by the business owner, and takes real actions inside the tools the business already uses.",
     clientProblem:
-      "A small business cannot staff every channel all day, and a chatbot that only answers questions still leaves the customer waiting for a person to act.",
+      "Most small businesses cannot staff every support channel all day, and standard chatbots only get halfway through the job: a person still has to step in to act.",
     solution:
-      "An agent runtime with resumable runs, ownership checks in code before the model sees a record, human approval for held actions, an MCP server with OAuth, and a 453-case eval suite that every change must pass.",
+      "A custom agent runtime with crash-resilient runs, ownership checks in code before the model sees a record, human approval for held actions, an MCP server with OAuth, and a 453-case eval suite that every change must pass.",
   },
   {
     year: "2026",
