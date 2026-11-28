@@ -66,7 +66,7 @@ export const experiences = [
   {
     startYear: "Sept 2025",
     endYear: "Jan 2026",
-    position: "Software Engineer (contract)",
+    position: "Software Engineer",
     company: "Trilogy (Khoros)",
     url: "https://www.khoros.com/",
     responsibilities:
@@ -83,7 +83,7 @@ export const experiences = [
   {
     startYear: "Jan 2025",
     endYear: "Sept 2025",
-    position: "Software Design Engineer (contract)",
+    position: "Software Design Engineer",
     company: "Elite Software Automation",
     url: "https://elitesoftwareautomation.com/",
     responsibilities:
@@ -99,7 +99,7 @@ export const experiences = [
   {
     startYear: "July 2024",
     endYear: "Dec 2024",
-    position: "AI Training Engineer, Pod Lead, Google DeepMind project (contract)",
+    position: "AI Training Engineer, Pod Lead, Google DeepMind project",
     company: "Turing",
     url: "https://www.turing.com/",
     responsibilities:
@@ -127,6 +127,45 @@ export const experiences = [
 ];
 
 export const projects = [
+  {
+    title: "Ezro — AI Customer Support Agent",
+    slug: "ezro",
+    description:
+      "An AI agent that answers a small business's customers on chat, email, SMS, WhatsApp and phone, follows procedures the owner writes in plain words, and acts in the business's own systems.",
+    url: "https://ezro.app",
+    imageSrc: "",
+    technologies: [
+      "TypeScript",
+      "Bun",
+      "PostgreSQL",
+      "pgvector",
+      "Claude API",
+      "MCP",
+      "OpenTelemetry",
+      "Twilio",
+      "LiveKit",
+    ],
+    isNDA: false,
+    clientProblem:
+      "A small business cannot staff every channel all day, and a chatbot that only answers questions does not finish the job: the customer still waits for a person to look up the order, move the booking or start the refund. Letting a model act in real systems is where it gets risky, because a wrong record shown to the wrong customer is a breach, not a typo.",
+    solution:
+      "I built my own agent loop over the Claude and OpenAI APIs, with tool calling, structured output held to a schema and a cost budget per run. A run is queued in the same transaction as the message that started it, and every model step is recorded before it is acted on, so a crashed run resumes from its step log. Before the model sees a record from a business's system, code compares its owner fields with the customer's verified identity and fails closed. A tool call held by policy waits for a person's approval.",
+    keyFeatures: [
+      "Agent runtime: my own loop over the Claude and OpenAI APIs with tool calling, schema-held structured output and a cost budget per run",
+      "Resumable runs: each model step is recorded before it is acted on, so a run that crashes picks up from its step log",
+      "SaaS integrations over REST and GraphQL (Shopify, Jobber, calendars), with ownership checked in code before the model sees a record",
+      "Twilio and Meta webhooks are signature-checked and claimed by event id, so a repeated delivery is handled once",
+      "MCP server on the official TypeScript SDK, with OAuth and a consent screen where the owner picks what an agent may do",
+      "Every agent run and model step is an OpenTelemetry span; a handoff passes the conversation to staff",
+      "Evals before a change ships: 453 cases graded on what actually changed, not on what the agent said",
+      "Voice: phone calls over Twilio SIP into a self-hosted LiveKit stack",
+    ],
+    impact:
+      "A prompt, tool or model change is kept only if a held-out half of the eval suite improves by more than the noise; the first climb took it from 79% to 85%. Moving answers from the text agent to the call model cut phone reply time from 15–30 seconds to about 1.5 seconds in tests.",
+    duration: "Feb 2026 – ongoing",
+    teamSize: "1 developer",
+    role: "Applied AI Engineer",
+  },
   {
     title: "Hitaji Bot — Autonomous Coding Agent",
     slug: "hitaji-bot",
@@ -315,6 +354,34 @@ export const projects = [
 ];
 
 export const projectsTableData = [
+  {
+    year: "2026",
+    project: "Ezro — AI Customer Support Agent",
+    slug: "ezro",
+    madeAt: "Ezro",
+    builtWith: [
+      "TypeScript",
+      "Bun",
+      "PostgreSQL",
+      "Claude API",
+      "MCP",
+      "Twilio",
+      "LiveKit",
+    ],
+    links: [
+      {
+        url: "https://ezro.app",
+        label: "ezro.app",
+      },
+    ],
+    isNDA: false,
+    description:
+      "An AI agent that answers a small business's customers on chat, email, SMS, WhatsApp and phone, follows procedures the owner writes in plain words, and acts in the business's own systems.",
+    clientProblem:
+      "A small business cannot staff every channel all day, and a chatbot that only answers questions still leaves the customer waiting for a person to act.",
+    solution:
+      "An agent runtime with resumable runs, ownership checks in code before the model sees a record, human approval for held actions, an MCP server with OAuth, and a 453-case eval suite that every change must pass.",
+  },
   {
     year: "2026",
     project: "Hitaji Brain — Agent Platform & Sandboxed Code Runtime",
