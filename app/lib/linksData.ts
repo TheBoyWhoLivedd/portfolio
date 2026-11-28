@@ -21,14 +21,35 @@ export const socialMediaLinks = [
 
 export const experiences = [
   {
-    startYear: "June 2020",
+    startYear: "Feb 2026",
+    endYear: "Present",
+    position: "Applied AI Engineer",
+    company: "Ezro",
+    url: "https://ezro.app",
+    responsibilities:
+      "My own product, which I design, build and run alone: an AI agent that answers a small business's customers on chat, email, SMS, WhatsApp and phone, and follows procedures the owner writes in plain words. Built the agent runtime over the Claude and OpenAI APIs with resumable runs and human approval, an MCP server with OAuth, REST and GraphQL integrations with Shopify and Jobber, a 453-case eval suite that every prompt, tool or model change must pass, and phone calls over Twilio SIP and LiveKit.",
+    technologies: [
+      "TypeScript",
+      "Node.js",
+      "Bun",
+      "PostgreSQL",
+      "pgvector",
+      "Claude API",
+      "MCP",
+      "OpenTelemetry",
+      "Twilio",
+      "LiveKit",
+    ],
+  },
+  {
+    startYear: "May 2021",
     endYear: "Present",
     position: "Founding Engineer",
     company: "Hitaji Technologies",
     url: "https://hitajitechnologies.com/",
     previousRoles: ["Full Stack Developer (Part-Time)"],
     responsibilities:
-      "Founding engineer for Hitaji 360, a production platform spanning 11 services across identity, payments, notifications, AI, and vertical products. Architected Hitaji Bot, whose generated changes have produced 60+ merged pull requests across 10+ microservices. Built a shared authorization registry for 97 LLM-callable capabilities and shipped URA EFRIS e-invoicing with RSA authentication and AES-encrypted fiscal submissions.",
+      "Founding engineer since 2021; I stepped away for the full-time contracts below and returned between them. Hitaji 360 is a production platform of 8 backend services across identity, payments, notifications, AI, and vertical products. Architected Hitaji Bot, whose generated changes have produced 60+ merged pull requests across 10+ microservices. Built a shared authorization registry for 97 LLM-callable capabilities and shipped URA EFRIS e-invoicing with RSA authentication and AES-encrypted fiscal submissions.",
     technologies: [
       "React",
       "React Native",
@@ -45,11 +66,11 @@ export const experiences = [
   {
     startYear: "Sept 2025",
     endYear: "Jan 2026",
-    position: "Software Engineer",
+    position: "Software Engineer (contract)",
     company: "Trilogy (Khoros)",
     url: "https://www.khoros.com/",
     responsibilities:
-      "AWS cost engineering across Khoros' enterprise SaaS products. Cut CloudWatch GetMetricData spend by approximately $129K/year through Datadog integration consolidation and Python automation. Led an ElastiCache consolidation toward a $146K/year savings target, migrating 60 of 90 Redis clusters to shared Valkey infrastructure before handoff. Analyzed CloudFront traffic exceeding 100M daily requests with Athena and Parquet to identify cache and origin-bandwidth savings.",
+      "AWS cost engineering across Khoros' enterprise SaaS products. Cut CloudWatch GetMetricData spend on one production account by 71% (about $181K a year, measured in Cost Explorer after the change) through Datadog integration consolidation and Python automation. Led an ElastiCache consolidation toward a $146K/year savings target, migrating 60 of 90 Redis clusters to shared Valkey infrastructure before handoff. Analyzed CloudFront traffic exceeding 100M daily requests with Athena and Parquet to identify cache and origin-bandwidth savings.",
     technologies: [
       "AWS",
       "Python",
@@ -62,7 +83,7 @@ export const experiences = [
   {
     startYear: "Jan 2025",
     endYear: "Sept 2025",
-    position: "Software Design Engineer",
+    position: "Software Design Engineer (contract)",
     company: "Elite Software Automation",
     url: "https://elitesoftwareautomation.com/",
     responsibilities:
@@ -78,7 +99,7 @@ export const experiences = [
   {
     startYear: "July 2024",
     endYear: "Dec 2024",
-    position: "AI Training Engineer, Google DeepMind project",
+    position: "AI Training Engineer, Pod Lead, Google DeepMind project (contract)",
     company: "Turing",
     url: "https://www.turing.com/",
     responsibilities:
@@ -280,13 +301,13 @@ export const projects = [
     keyFeatures: [
       "Financial rules engine: three contribution modes, fine compounding, simple/reducing-balance/compound interest, time-weighted profit distribution",
       "Payment waterfall allocation (fines → interest → principal → savings)",
-      "Multi-step approval workflows for payments, loans, and distributions, with proof-of-payment attachments via S3 pre-signed URLs",
+      "Multi-step approval workflows for payments, loans, and distributions, with document attachments via S3 pre-signed URLs",
       "Soft-delete audit tracking — every change is reconstructable",
       "AI accountant assistant over typed tool contracts: read-only financial insight (cash position, member statements, audit events), scoped to club-level permissions",
       "Three-tier SaaS monetization (Stripe) with feature gating enforced at both the UI and server-action boundary",
     ],
     impact:
-      "Clubs run their entire financial operation on it — contributions through profit distribution — with every figure traceable back to the rule and the approval that produced it. 36+ test files cover the money paths.",
+      "Clubs run their entire financial operation on it — contributions through profit distribution — with every figure traceable back to the rule and the approval that produced it. 188 automated test files, about 108 of them on the money logic.",
     duration: "Ongoing",
     teamSize: "2 developers",
     role: "Full-Stack Developer",

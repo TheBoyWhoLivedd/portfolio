@@ -19,9 +19,20 @@ const Hero = () => {
         </div>
         <div>
           <p className="mb-4">
-            I&apos;m a full-stack and applied AI engineer with six years of
-            experience shipping production SaaS, mobile, government, and
-            financial systems. I&apos;m the founding engineer at{" "}
+            I&apos;m a full-stack and applied AI engineer with more than five
+            years of experience shipping production SaaS, mobile, government,
+            and financial systems. On my own product,{" "}
+            <Link
+              className="font-semibold text-secondary hover:text-black focus-visible:text-black"
+              href="https://ezro.app"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Ezro
+            </Link>
+            , I build an AI agent that answers a small business&apos;s
+            customers on chat, email, SMS, WhatsApp and phone. I&apos;m also
+            the founding engineer at{" "}
             <span className="font-semibold text-secondary">
               Hitaji Technologies
             </span>
@@ -34,7 +45,7 @@ const Hero = () => {
             >
               Hitaji 360
             </Link>
-            , where I work across 11 production services and build authorized
+            , where I work across 8 backend services and build authorized
             AI agents, payment infrastructure, and products for schools,
             SACCOs, legal teams, agriculture, and construction.
           </p>
@@ -64,7 +75,7 @@ const Hero = () => {
             >
               Khoros&apos;
             </Link>{" "}
-            CloudWatch spend by approximately $129K a year, and spent two years
+            CloudWatch spend by about $181K a year, and spent two years
             at the{" "}
             <Link
               className="font-medium text-secondary hover:text-black focus-visible:text-teal-300"
@@ -106,7 +117,7 @@ const Hero = () => {
             <Link
               className="inline-flex items-center font-medium leading-tight text-secondary font-semibold text-secondary group"
               aria-label="View Full Résumé"
-              href="https://1d1d80ogr0.ufs.sh/f/BhhFqnIpzN8il5Tze2RcqHI42gc0t6w18AauWVUPJLXZKMCE"
+              href="https://1d1d80ogr0.ufs.sh/f/BhhFqnIpzN8i5Wqh7grdiXYIutjEqxMKFmCG9O31UhVaQfZR"
               target="_blank"
               rel="noopener noreferrer"
             >
