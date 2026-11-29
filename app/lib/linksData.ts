@@ -42,14 +42,14 @@ export const experiences = [
     ],
   },
   {
-    startYear: "May 2021",
+    startYear: "June 2020",
     endYear: "Present",
     position: "Founding Engineer",
     company: "Hitaji Technologies",
     url: "https://hitajitechnologies.com/",
     previousRoles: ["Full Stack Developer (Part-Time)"],
     responsibilities:
-      "Founding engineer since 2021; I stepped away for the full-time contracts below and returned between them. Hitaji 360 is a production platform of 8 backend services across identity, payments, notifications, AI, and vertical products. Architected Hitaji Bot, whose generated changes have produced 60+ merged pull requests across 10+ microservices. Built a shared authorization registry for 97 LLM-callable capabilities and shipped URA EFRIS e-invoicing with RSA authentication and AES-encrypted fiscal submissions.",
+      "Founding engineer since 2020; I stepped away for the full-time contracts below and returned between them. Hitaji 360 is a production platform of 8 backend services across identity, payments, notifications, AI, and vertical products. Architected Hitaji Bot, whose generated changes have produced 60+ merged pull requests across 10+ microservices. Built a shared authorization registry for 97 LLM-callable capabilities and shipped URA EFRIS e-invoicing with RSA authentication and AES-encrypted fiscal submissions.",
     technologies: [
       "React",
       "React Native",

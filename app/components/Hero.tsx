@@ -19,7 +19,7 @@ const Hero = () => {
         </div>
         <div>
           <p className="mb-4">
-            I&apos;m a full-stack and applied AI engineer with more than five
+            I&apos;m a full-stack and applied AI engineer with six
             years of experience shipping production SaaS, mobile, government,
             and financial systems. At{" "}
             <Link
@@ -117,7 +117,7 @@ const Hero = () => {
             <Link
               className="inline-flex items-center font-medium leading-tight text-secondary font-semibold text-secondary group"
               aria-label="View Full Résumé"
-              href="https://1d1d80ogr0.ufs.sh/f/BhhFqnIpzN8i5Wqh7grdiXYIutjEqxMKFmCG9O31UhVaQfZR"
+              href="https://1d1d80ogr0.ufs.sh/f/BhhFqnIpzN8iHT0PxZlZ9l1bix0tjmGuFsqKpgTD6Uydvn45"
               target="_blank"
               rel="noopener noreferrer"
             >
